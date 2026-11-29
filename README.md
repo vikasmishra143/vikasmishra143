@@ -31,7 +31,7 @@ Generative AI • RAG • Agentic AI • LLM Fine-tuning • LLM Evaluation • 
 
 ## 📌 Featured Projects
 - Project Indus (Indic LLM)
-- Document Q&A with RAG ([genai-cli](https://github.com/vikasmishra143/genai-cli))
+- Document Q&A with RAG
 - GenAI RAG Chatbot
 - Fraud Call Detection (Edge AI)
 
