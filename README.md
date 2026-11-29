@@ -1,38 +1,39 @@
 # Hi, I'm Vikas Mishra 👋
 
-### AI Engineer | GenAI • LLMs • Edge AI • Android ML
+### Generative AI Engineer | RAG • Agentic AI • LLMs
 
-AI Engineer at Tech Mahindra building scalable GenAI systems, 
-LLM pipelines, and on-device AI applications optimized for NPUs.
+Generative AI Engineer at Tech Mahindra's Makers Lab (R&D), building LLM systems:
+RAG pipelines, agentic AI workflows, fine-tuning and evaluation, and quantized models
+that run offline on Qualcomm NPUs.
 
 ---
 
 ## 🚀 Current Work
-- Project Indus (Indic LLM)
-- Edge AI for Android
-- Real-time AI inference systems
-- Qualcomm NPU optimization
+- Project Indus: a sovereign Indic-language LLM (data pipelines, evaluation, model selection)
+- RAG pipelines and agentic AI workflows with LangChain and LangGraph
+- Quantized on-device LLM assistants (INT8, AIMET) on Qualcomm NPU
 
 ---
 
-## 🧠 Interests
-GenAI • LLMs • RAG • Agentic AI • Edge AI • On-device ML
+## 🧠 Focus Areas
+Generative AI • RAG • Agentic AI • LLM Fine-tuning • LLM Evaluation • Vector Search
 
 ---
 
 ## 🛠️ Tech Stack
-**Languages:** Python, Kotlin, Java  
-**AI/ML:** PyTorch, TensorFlow, LangChain, RAG, AIMET, ONNX  
-**Android:** Jetpack Compose, MVVM, StateFlow  
-**Tools:** Git, Firebase, Ollama, Android Studio
+**Languages:** Python, SQL  
+**GenAI:** PyTorch, Hugging Face, LangChain, LangGraph, RAG, Prompt Engineering  
+**Retrieval:** FAISS, ChromaDB, embeddings, semantic search  
+**Optimization:** AIMET, INT8 quantization, ONNX, TensorFlow Lite  
+**Tools:** Git, Docker, Azure ML
 
 ---
 
 ## 📌 Featured Projects
-- Fraud Call Detection (Edge AI)
-- Project Indus
-- Automotive AI Assistant
+- Project Indus (Indic LLM)
+- Document Q&A with RAG ([genai-cli](https://github.com/vikasmishra143/genai-cli))
 - GenAI RAG Chatbot
+- Fraud Call Detection (Edge AI)
 
 ---
 
@@ -40,9 +41,5 @@ GenAI • LLMs • RAG • Agentic AI • Edge AI • On-device ML
 [vikas-mishra-portfolio.vercel.app](https://vikas-mishra-portfolio.vercel.app/)
 
 ## 📫 Connect
-- LinkedIn: linkedin.com/in/vikas-mishra-2a589a215
-- GitHub: github.com/vikasmishra143
-
----
-
-⭐ Building scalable AI systems for cloud and edge environments.
+- LinkedIn: [linkedin.com/in/vikas-mishra-2a589a215](https://www.linkedin.com/in/vikas-mishra-2a589a215)
+- GitHub: [github.com/vikasmishra143](https://github.com/vikasmishra143)
